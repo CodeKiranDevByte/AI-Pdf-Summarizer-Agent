@@ -1,0 +1,6 @@
+streamlit
+crewai
+PyPDF2
+graphviz
+transformers
+sentencepiece
